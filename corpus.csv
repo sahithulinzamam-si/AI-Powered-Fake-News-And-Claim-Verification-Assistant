@@ -1,0 +1,7 @@
+passage_id,text,source_name,url,source_tier,published_date
+P1,"The Reserve Bank of India kept the repo rate unchanged at 6.5 percent in its December 2024 monetary policy review to balance inflation and growth.",Reserve Bank of India,https://www.rbi.org.in,High,2024-12-06
+P2,"India's Chandrayaan-3 mission successfully soft-landed the Vikram lander near the lunar south pole on August 23, 2023.",ISRO,https://www.isro.gov.in,High,2023-08-23
+P3,"According to NASA and the WMO, 2023 was the warmest year on record globally, surpassing the previous record set in 2016.",NASA,https://climate.nasa.gov,High,2024-01-12
+P4,"Health authorities including the WHO confirm that routine vaccines undergo multi-phase clinical trials and do not cause autism.",WHO,https://www.who.int,High,2023-05-10
+P5,"Viral social media posts claiming that drinking hot lemon water cures COVID-19 are false and unsupported by clinical evidence.",Reuters Fact Check,https://www.reuters.com/fact-check,High,2022-03-15
+P6,"Unverified blog posts claimed the central bank slashed the repo rate to 4 percent in late 2024, which contradicts official monetary policy statements.",Example Blog,https://example.com/blog,Low,2024-12-08
